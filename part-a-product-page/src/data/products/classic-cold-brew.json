@@ -1,0 +1,113 @@
+{
+  "id": "classic-cold-brew",
+  "category": "Cold Brew",
+  "name": "Daily Brew Classic Cold Brew",
+  "shortLabel": "Classic Cold Brew",
+  "packSize": "200 ml × 6 pack",
+  "price": 540,
+  "mrp": 600,
+  "currency": "₹",
+  "badge": "Zero Added Sugar",
+  "image": "/images/classic-cold-brew.jpg",
+  "imageAlt": "Daily Brew Classic Cold Brew 200 ml bottles beside iced coffee and roasted Arabica beans",
+  "tagline": "Slow-steeped 16-hour Chikmagalur Arabica cold brew — smooth, bold, and ready to pour.",
+  "shippingNote": "Free standard shipping on prepaid orders above ₹499 • Ships in 1–2 business days",
+  "description": "Crafted from 100% single-origin Indian Arabica beans coarsely ground and cold-steeped for 16 hours. Naturally sweet with low acidity, zero added sugar, and zero preservatives.",
+  "tastingNotes": ["Dark Cocoa", "Caramel", "Low Acidity"],
+  "nutritionSnapshot": [
+    { "label": "Caffeine / Bottle", "value": "~150 mg" },
+    { "label": "Added Sugar", "value": "0 g" },
+    { "label": "Cold Steep", "value": "16 Hours" },
+    { "label": "Keep Chilled", "value": "2–6°C" }
+  ],
+  "trustBadges": [
+    "Free Shipping ₹499+",
+    "100% Single-Origin Arabica",
+    "7-Day Freshness After Opening"
+  ],
+  "visual": {
+    "accentColor": "#4a2c1d",
+    "surfaceColor": "#f4ebe2",
+    "labelText": "CLASSIC",
+    "subLabel": "100% ARABICA • 16-HR STEEP"
+  },
+  "highlights": [
+    "~150 mg caffeine per bottle",
+    "100% Vegan & Zero Sugar",
+    "Refrigerate at 2–6°C"
+  ],
+  "benefits": [
+    {
+      "title": "67% Less Acidity Than Hot Brew",
+      "detail": "Cold water extraction skips bitter oils and harsh acids, making every sip gentle on your stomach."
+    },
+    {
+      "title": "Clean Energy, Zero Crash",
+      "detail": "Each 200 ml bottle delivers ~150 mg natural caffeine with zero added sugar or artificial sweeteners."
+    },
+    {
+      "title": "Ready in 5 Seconds",
+      "detail": "No brewer, filter, or 16-hour wait needed. Grab a chilled bottle from the fridge and pour over ice."
+    }
+  ],
+  "ingredients": [
+    "Purified Water",
+    "100% Roasted Indian Arabica Coffee (Chikmagalur, Medium-Dark Roast)"
+  ],
+  "servingInstructions": [
+    "Keep chilled at 2–6°C. Shake the bottle gently before opening.",
+    "Pour 200 ml over a glass filled with ice cubes for a crisp black cold brew.",
+    "Or add 50–100 ml cold dairy milk or oat milk for a creamy iced latte."
+  ],
+  "faqs": [
+    {
+      "question": "How long does the cold brew last after opening?",
+      "answer": "Keep it refrigerated at 2–6°C and finish within 7 days of opening. Unopened bottles stay fresh refrigerated for up to 90 days from manufacture."
+    },
+    {
+      "question": "Does it contain any sugar, milk, or preservatives?",
+      "answer": "No. Daily Brew Classic Cold Brew has only two ingredients—coffee and purified water—with zero added sugar, dairy, or preservatives."
+    },
+    {
+      "question": "How much caffeine is in one 200 ml bottle?",
+      "answer": "One 200 ml bottle contains approximately 150 mg of caffeine, roughly equivalent to two shots of espresso."
+    },
+    {
+      "question": "Can I heat it or mix it with milk?",
+      "answer": "Yes! While cold brew is designed to be served chilled over ice, you can mix it with cold or warm milk or oat milk without losing its smooth flavour."
+    }
+  ],
+  "reviews": {
+    "averageRating": 4.8,
+    "totalCount": 142,
+    "items": [
+      {
+        "id": "rev-c1",
+        "author": "Ananya M.",
+        "location": "Bengaluru",
+        "rating": 5,
+        "verified": true,
+        "date": "2026-11-18",
+        "comment": "Super smooth and zero bitterness even when I drink it black. Replaced my afternoon café runs completely."
+      },
+      {
+        "id": "rev-c2",
+        "author": "Rohan K.",
+        "location": "Mumbai",
+        "rating": 5,
+        "verified": true,
+        "date": "2026-11-24",
+        "comment": "Love that there is no hidden sugar. Great kick before morning workouts—tastes awesome over ice with oat milk."
+      },
+      {
+        "id": "rev-c3",
+        "author": "Sneha P.",
+        "location": "Pune",
+        "rating": 4,
+        "verified": true,
+        "date": "2026-12-02",
+        "comment": "Very convenient 200 ml bottles for office days. Wish a 12-pack option existed too!"
+      }
+    ]
+  }
+}

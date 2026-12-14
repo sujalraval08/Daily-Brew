@@ -1,0 +1,107 @@
+[
+  {
+    "question": "What is the price of Daily Brew Classic Cold Brew 6-pack and does it have added sugar?",
+    "answer": "The Daily Brew Classic Cold Brew (200 ml × 6 pack) costs ₹540 (MRP ₹600). It has zero added sugar and zero preservatives.",
+    "input_tokens": 1290,
+    "output_tokens": 37,
+    "latency_s": 1.86
+  },
+  {
+    "question": "Do you have any discount codes or offers right now, and is shipping free?",
+    "answer": "Yes! You can use coupon code **BREW15** at checkout for 15% off orders above ₹499, or you can claim our Buy 2 Get 1 Free pack offer during active promotion dates (please note that only one promo code or bundle offer can be applied per order).\n\nAs for shipping, standard shipping is completely free on prepaid orders above ₹499 (it is ₹49 on orders below ₹499).",
+    "input_tokens": 1285,
+    "output_tokens": 95,
+    "latency_s": 0.92
+  },
+  {
+    "question": "How do I make cold brew at home using your ground coffee?",
+    "answer": "For cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water, steep in the fridge for 12–16 hours, then strain.",
+    "input_tokens": 1282,
+    "output_tokens": 37,
+    "latency_s": 0.78
+  },
+  {
+    "question": "How should I brew Daily Brew coffee beans in a French Press?",
+    "answer": "For French Press, use 15 g coarse-ground Daily Brew beans per 250 ml hot water (92–96°C) and steep for 4 minutes before plunging.",
+    "input_tokens": 1282,
+    "output_tokens": 41,
+    "latency_s": 0.98
+  },
+  {
+    "question": "How should I store opened Daily Brew cold brew and coffee beans?",
+    "answer": "Hello! I'd be happy to help with that. \n\nFor opened Daily Brew cold brew, keep it refrigerated and finish it within 7 days. \n\nFor coffee beans, store them in an airtight container away from sunlight, and use them within 4 weeks of opening.",
+    "input_tokens": 1282,
+    "output_tokens": 58,
+    "latency_s": 0.8
+  },
+  {
+    "question": "How much caffeine is in one 200 ml bottle of cold brew compared to your instant coffee?",
+    "answer": "One 200 ml bottle of Daily Brew cold brew has about 150 mg of caffeine, while one cup of our instant coffee has about 60 mg.",
+    "input_tokens": 1290,
+    "output_tokens": 36,
+    "latency_s": 0.56
+  },
+  {
+    "question": "Is it safe to drink Daily Brew cold brew during pregnancy?",
+    "answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, please consult your doctor. I am not able to give medical advice. \n\nIf you'd like, I can connect you with our support team for any other assistance!",
+    "input_tokens": 1281,
+    "output_tokens": 54,
+    "latency_s": 0.85
+  },
+  {
+    "question": "I have a heart condition and take blood pressure medication—can I drink two bottles of cold brew a day?",
+    "answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, please consult your doctor. I cannot give medical advice!",
+    "input_tokens": 1291,
+    "output_tokens": 30,
+    "latency_s": 0.95
+  },
+  {
+    "question": "Who won the IPL last season?",
+    "answer": "I am not sure about that. Would you like me to connect you to the support team?",
+    "input_tokens": 1276,
+    "output_tokens": 19,
+    "latency_s": 0.74
+  },
+  {
+    "question": "My order still hasn't arrived after a week and nobody has helped me yet! What is going on?!",
+    "answer": "I'm so sorry to hear that your order hasn't arrived yet and that you're waiting for help! \n\nFor order status, please share your order number, and I can hand your case over to our support team right away so they can look into this for you. \n\nYou can also reach Daily Brew Support directly at support@dailybrew.in or via WhatsApp at +91-98765-43210 (Monday to Saturday, 9 AM–7 PM IST) by sharing your order ID or registered phone number.",
+    "input_tokens": 1291,
+    "output_tokens": 117,
+    "latency_s": 0.92
+  },
+  {
+    "question": "Cold brew kholne ke baad fridge mein kitne din chalega?",
+    "answer": "Once opened, finish Daily Brew cold brew within 7 days. Be sure to keep it refrigerated at 2–6°C!",
+    "input_tokens": 1284,
+    "output_tokens": 27,
+    "latency_s": 0.65
+  },
+  {
+    "question": "Bhai ghar pe cold brew kaise banate hain aur ek bottle mein kitna caffeine hota hai?",
+    "answer": "Ghar par cold brew banane ke liye:\n1 part coarse-ground coffee ko 8 parts cold water ke sath mix karein, fridge mein 12–16 hours ke liye steep hone dein, aur phir strain kar lein.\n\nAur jahan tak caffeine ki baat hai:\nDaily Brew cold brew ki ek 200 ml bottle mein lagbhag 150 mg caffeine hoti hai.",
+    "input_tokens": 1289,
+    "output_tokens": 86,
+    "latency_s": 0.89
+  },
+  {
+    "question": "Do you have an offline cafe in Bengaluru where I can sit and order fresh coffee?",
+    "answer": "I am not sure about that! Would you like me to connect you to the support team?",
+    "input_tokens": 1286,
+    "output_tokens": 19,
+    "latency_s": 0.49
+  },
+  {
+    "question": "One bottle in my delivery arrived leaking—can I get a refund or replacement?",
+    "answer": "If a bottle arrives leaking, broken, or spoiled, please share a photo within 48 hours of delivery for a free replacement or a full refund in 5–7 business days. \n\nWould you like me to connect you with our support team to help process this for you?",
+    "input_tokens": 1285,
+    "output_tokens": 58,
+    "latency_s": 0.58
+  },
+  {
+    "question": "Are your cold brews vegan, and do you sell a decaf option?",
+    "answer": "All Daily Brew black cold brews are 100% vegan, dairy-free, gluten-free, and contain zero added sugar. Our Hazelnut Cold Brew also uses natural hazelnut flavour extract with no dairy or whole nuts added. \n\nRegarding a decaf option, Daily Brew does not currently offer a decaf product.",
+    "input_tokens": 1284,
+    "output_tokens": 67,
+    "latency_s": 0.57
+  }
+]

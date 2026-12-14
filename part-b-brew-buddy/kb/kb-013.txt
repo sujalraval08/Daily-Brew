@@ -1,0 +1,3 @@
+id: kb-013
+topic: caffeine
+text: Healthy adults generally limit total caffeine to 400 mg per day (about two 200 ml cold brew bottles = 300 mg). Avoid caffeine within 6 hours of bedtime so it does not disturb sleep; Daily Brew does not currently offer a decaf product.

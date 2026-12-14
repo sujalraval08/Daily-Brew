@@ -1,0 +1,112 @@
+{
+  "id": "coffee-beans",
+  "category": "Coffee Beans",
+  "name": "Daily Brew Chikmagalur Coffee Beans",
+  "shortLabel": "Arabica Beans",
+  "packSize": "250 g pack",
+  "price": 399,
+  "mrp": 450,
+  "currency": "₹",
+  "badge": "Single-Origin Estate",
+  "image": "/images/coffee-beans.jpg",
+  "imageAlt": "Daily Brew 250g Chikmagalur Arabica coffee bean pouch with freshly roasted beans",
+  "tagline": "Medium-dark roasted 100% Indian Arabica beans — available Whole Bean, Coarse, or Fine grind.",
+  "shippingNote": "Free standard shipping on prepaid orders above ₹499 • Ships in 1–2 business days",
+  "description": "Grown at high elevation in Chikmagalur and roasted in small weekly batches for notes of dark chocolate and toasted almond. Ideal for Cold Brew at home, French Press, Moka Pot, or Pour-Over.",
+  "tastingNotes": ["Dark Chocolate", "Toasted Almond", "Balanced Body"],
+  "nutritionSnapshot": [
+    { "label": "Roast Level", "value": "Med-Dark" },
+    { "label": "Origin", "value": "Chikmagalur" },
+    { "label": "Pack Weight", "value": "250 g" },
+    { "label": "Use Within", "value": "4 Weeks" }
+  ],
+  "trustBadges": [
+    "Roasted Weekly in Small Batches",
+    "Available in 3 Grind Sizes",
+    "100% Indian Arabica"
+  ],
+  "visual": {
+    "accentColor": "#5b341e",
+    "surfaceColor": "#f3e9dd",
+    "labelText": "ARABICA BEANS",
+    "subLabel": "CHIKMAGALUR • MEDIUM-DARK ROAST"
+  },
+  "highlights": [
+    "100% Chikmagalur Arabica",
+    "Ideal for Cold Brew & French Press",
+    "Resealable Freshness Pouch"
+  ],
+  "benefits": [
+    {
+      "title": "Roasted Fresh Every Week",
+      "detail": "Small-batch roasting locks in natural sweetness and cocoa aroma before sealing."
+    },
+    {
+      "title": "Brew Your Way at Home",
+      "detail": "Make crisp 1:8 cold brew overnight, a rich 4-minute French Press, or a clean Pour-Over."
+    },
+    {
+      "title": "Zero Fillers or Chicory",
+      "detail": "Pure 100% specialty-grade Indian Arabica with zero chicory or artificial flavourings."
+    }
+  ],
+  "ingredients": [
+    "100% Roasted Indian Arabica Coffee Beans (Chikmagalur Estate)"
+  ],
+  "servingInstructions": [
+    "For Home Cold Brew: mix 1 part coarse-ground coffee with 8 parts cold water, steep in the fridge 12–16 hours, then strain.",
+    "For French Press: use 15 g coarse-ground beans per 250 ml hot water (92–96°C) and steep 4 minutes before plunging.",
+    "Store beans in an airtight container away from sunlight and finish within 4 weeks of opening."
+  ],
+  "faqs": [
+    {
+      "question": "Which grind options are available?",
+      "answer": "Available in Whole Bean, Coarse Grind (for Cold Brew and French Press), and Fine Grind (for Moka Pot and South Indian Filter)."
+    },
+    {
+      "question": "How should I store coffee beans after opening?",
+      "answer": "Store them in an airtight container away from direct sunlight in a cool place and use within 4 weeks of opening."
+    },
+    {
+      "question": "How do I make Daily Brew cold brew at home using these beans?",
+      "answer": "Mix 1 part coarse-ground coffee with 8 parts cold water, steep in your refrigerator for 12–16 hours, then strain."
+    },
+    {
+      "question": "Is there any chicory mixed in?",
+      "answer": "No. Every pack is 100% pure single-origin Indian Arabica coffee."
+    }
+  ],
+  "reviews": {
+    "averageRating": 4.9,
+    "totalCount": 84,
+    "items": [
+      {
+        "id": "rev-b1",
+        "author": "Siddharth R.",
+        "location": "Bengaluru",
+        "rating": 5,
+        "verified": true,
+        "date": "2026-11-19",
+        "comment": "Coarse grind makes unbelievable homemade cold brew with a clean chocolate finish."
+      },
+      {
+        "id": "rev-b2",
+        "author": "Neha V.",
+        "location": "Gurugram",
+        "rating": 5,
+        "verified": true,
+        "date": "2026-11-28",
+        "comment": "Fresh roast aroma as soon as you open the zip bag. My morning French Press staple now."
+      },
+      {
+        "id": "rev-b3",
+        "author": "Arjun T.",
+        "location": "Kochi",
+        "rating": 5,
+        "verified": true,
+        "date": "2026-12-04",
+        "comment": "Ordered the 250g × 2 pack—consistent grind size and zero sourness."
+      }
+    ]
+  }
+}

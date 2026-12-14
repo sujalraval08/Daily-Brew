@@ -1,0 +1,3 @@
+id: kb-012
+topic: storage
+text: Unopened Daily Brew cold brew bottles stay fresh in the fridge for up to 90 days from manufacture (check the best-before date on the cap). Store instant coffee jars tightly closed in a cool, dry place and finish within 6 months of opening.

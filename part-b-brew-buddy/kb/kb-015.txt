@@ -1,0 +1,3 @@
+id: kb-015
+topic: shipping
+text: Standard shipping is free on prepaid orders above ₹499 and ₹49 on orders below ₹499. Daily Brew ships across India via Delhivery and BlueDart; Cash on Delivery (COD) is available up to ₹2,000 with a ₹30 COD fee.

@@ -1,0 +1,56 @@
+{
+  "slides": [
+    {
+      "id": "slide-ritual",
+      "eyebrow": "Small-Batch Craft • Chikmagalur",
+      "title": "Slow-Steeped Cold Brew, Ready in 5 Seconds.",
+      "subtitle": "100% Indian Arabica steeped for 16 hours in cold water for velvety smoothness, 67% less acidity, and zero added sugar.",
+      "ctaLabel": "Shop Classic Cold Brew",
+      "targetProductId": "classic-cold-brew",
+      "image": "/images/hero-lifestyle.jpg",
+      "imageAlt": "Chilled Daily Brew cold brew poured over ice cubes beside bottles and roasted beans"
+    },
+    {
+      "id": "slide-hazelnut",
+      "eyebrow": "Zero Sugar • Natural Flavour",
+      "title": "Toasted Hazelnut Meets 16-Hour Cold Brew.",
+      "subtitle": "Rich roasted hazelnut aroma with zero syrup and zero dairy. Pour over ice or oat milk for an instant café treat.",
+      "ctaLabel": "Explore Hazelnut Cold Brew",
+      "targetProductId": "hazelnut-cold-brew",
+      "image": "/images/hazelnut-cold-brew.jpg",
+      "imageAlt": "Daily Brew Hazelnut Cold Brew bottles with iced coffee swirl and roasted hazelnuts"
+    },
+    {
+      "id": "slide-beans",
+      "eyebrow": "Roast-to-Door • Whole & Ground",
+      "title": "Brew Fresh at Home With Chikmagalur Beans.",
+      "subtitle": "From 1:8 overnight cold brews to crisp French Press mornings—available in Whole Bean, Coarse, and Fine grinds.",
+      "ctaLabel": "View Coffee Beans",
+      "targetProductId": "coffee-beans",
+      "image": "/images/coffee-beans.jpg",
+      "imageAlt": "Daily Brew 250g Chikmagalur Arabica coffee beans pouch and roasted beans"
+    }
+  ],
+  "brandPillars": [
+    {
+      "number": "01",
+      "title": "16-Hour Cold Steep",
+      "detail": "Extracted slowly in cold purified water so every bottle stays naturally sweet and gentle on the stomach."
+    },
+    {
+      "number": "02",
+      "title": "Single-Origin Arabica",
+      "detail": "100% shade-grown Chikmagalur Arabica beans roasted in small weekly batches with zero chicory or fillers."
+    },
+    {
+      "number": "03",
+      "title": "Clean Label Promise",
+      "detail": "Zero added sugar, zero preservatives, and 100% vegan across our entire cold brew, bean, and instant lineup."
+    },
+    {
+      "number": "04",
+      "title": "Chilled & Fast Delivery",
+      "detail": "Dispatched in 1–2 business days via Delhivery and BlueDart with free shipping on prepaid orders above ₹499."
+    }
+  ]
+}

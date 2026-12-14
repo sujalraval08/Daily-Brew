@@ -1,0 +1,114 @@
+{
+  "id": "hazelnut-cold-brew",
+  "category": "Cold Brew",
+  "name": "Daily Brew Hazelnut Cold Brew",
+  "shortLabel": "Hazelnut Cold Brew",
+  "packSize": "200 ml × 6 pack",
+  "price": 590,
+  "mrp": 650,
+  "currency": "₹",
+  "badge": "Natural Flavour",
+  "image": "/images/hazelnut-cold-brew.jpg",
+  "imageAlt": "Daily Brew Hazelnut Cold Brew 200 ml bottles beside iced coffee and roasted hazelnuts",
+  "tagline": "Velvety 16-hour cold brew infused with toasted hazelnut aroma — rich flavour, zero sugar.",
+  "shippingNote": "Free standard shipping on prepaid orders above ₹499 • Ships in 1–2 business days",
+  "description": "Our signature Chikmagalur Arabica cold brew paired with natural roasted hazelnut flavour extract. Smooth, nutty, and aromatic without syrupy sweetness.",
+  "tastingNotes": ["Toasted Hazelnut", "Smooth Cocoa", "Zero Syrup"],
+  "nutritionSnapshot": [
+    { "label": "Caffeine / Bottle", "value": "~150 mg" },
+    { "label": "Added Sugar", "value": "0 g" },
+    { "label": "Cold Steep", "value": "16 Hours" },
+    { "label": "Dairy / Nuts", "value": "100% Vegan" }
+  ],
+  "trustBadges": [
+    "Free Shipping ₹499+",
+    "Natural Hazelnut Extract",
+    "100% Vegan & Dairy-Free"
+  ],
+  "visual": {
+    "accentColor": "#8c4a1c",
+    "surfaceColor": "#f7eadc",
+    "labelText": "HAZELNUT",
+    "subLabel": "TOASTED NUT AROMA • ZERO SUGAR"
+  },
+  "highlights": [
+    "~150 mg caffeine per bottle",
+    "Zero Sugar • Dairy-Free",
+    "Natural Roasted Hazelnut Extract"
+  ],
+  "benefits": [
+    {
+      "title": "Café Hazelnut Flavour Without Syrup",
+      "detail": "Delivers warm roasted hazelnut aroma with zero added sugar or sticky dessert syrups."
+    },
+    {
+      "title": "Velvety With Milk or Oat Milk",
+      "detail": "The nutty finish pairs effortlessly with chilled dairy or plant milk for a 10-second iced hazelnut latte."
+    },
+    {
+      "title": "Gentle Low-Acid Steep",
+      "detail": "16-hour cold extraction keeps the coffee smooth, balanced, and easy to drink every day."
+    }
+  ],
+  "ingredients": [
+    "Purified Water",
+    "100% Roasted Indian Arabica Coffee (Chikmagalur)",
+    "Natural Roasted Hazelnut Flavour Extract (No whole nuts or dairy added)"
+  ],
+  "servingInstructions": [
+    "Chill at 2–6°C and shake gently before opening to wake up the hazelnut aroma.",
+    "Pour over ice and enjoy black for a crisp, nutty finish.",
+    "For a café-style treat, top with 80 ml chilled almond, oat, or dairy milk."
+  ],
+  "faqs": [
+    {
+      "question": "Is Daily Brew Hazelnut Cold Brew sweet?",
+      "answer": "No, it contains zero added sugar or artificial sweeteners. You taste toasted hazelnut aroma alongside smooth Arabica coffee."
+    },
+    {
+      "question": "Does it contain actual nuts or dairy?",
+      "answer": "No whole nuts or dairy are added—it uses natural hazelnut flavour extract and is 100% vegan and dairy-free. However, it is bottled in a facility handling flavour extracts."
+    },
+    {
+      "question": "How should I store opened bottles?",
+      "answer": "Keep refrigerated at 2–6°C and consume within 7 days of opening."
+    },
+    {
+      "question": "How much caffeine is inside each 200 ml bottle?",
+      "answer": "Just like our Classic Cold Brew, each 200 ml bottle contains about 150 mg of natural caffeine."
+    }
+  ],
+  "reviews": {
+    "averageRating": 4.9,
+    "totalCount": 96,
+    "items": [
+      {
+        "id": "rev-h1",
+        "author": "Vikram S.",
+        "location": "Hyderabad",
+        "rating": 5,
+        "verified": true,
+        "date": "2026-11-21",
+        "comment": "Smells incredible the moment you open the cap! No artificial aftertaste and zero sugar."
+      },
+      {
+        "id": "rev-h2",
+        "author": "Meera N.",
+        "location": "Chennai",
+        "rating": 5,
+        "verified": true,
+        "date": "2026-11-29",
+        "comment": "With oat milk and ice this tastes like a ₹300 coffee shop drink. Ordered my second pack already."
+      },
+      {
+        "id": "rev-h3",
+        "author": "Kabir D.",
+        "location": "Delhi",
+        "rating": 5,
+        "verified": true,
+        "date": "2026-12-05",
+        "comment": "Balanced hazelnut flavour that doesn't overpower the coffee. Smooth every single time."
+      }
+    ]
+  }
+}

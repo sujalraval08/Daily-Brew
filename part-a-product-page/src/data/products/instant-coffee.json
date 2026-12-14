@@ -1,0 +1,112 @@
+{
+  "id": "instant-coffee",
+  "category": "Instant Coffee",
+  "name": "Daily Brew Freeze-Dried Instant Coffee",
+  "shortLabel": "Instant Coffee",
+  "packSize": "100 g jar (50 cups)",
+  "price": 249,
+  "mrp": 299,
+  "currency": "₹",
+  "badge": "Hot or Iced Ready",
+  "image": "/images/instant-coffee.jpg",
+  "imageAlt": "Daily Brew 100g freeze-dried instant coffee glass jar beside a cup of black coffee",
+  "tagline": "100% freeze-dried Arabica crystals that dissolve cleanly in hot or cold water and milk.",
+  "shippingNote": "Free standard shipping on prepaid orders above ₹499 • Ships in 1–2 business days",
+  "description": "Freeze-dried to preserve delicate roasted coffee aromatics without the burnt taste of spray-dried instant coffee. Makes roughly 50 smooth cups at ~60 mg caffeine per cup.",
+  "tastingNotes": ["Smooth Roast", "Mild Cocoa", "Zero Bitterness"],
+  "nutritionSnapshot": [
+    { "label": "Caffeine / Cup", "value": "~60 mg" },
+    { "label": "Servings / Jar", "value": "~50 Cups" },
+    { "label": "Added Sugar", "value": "0 g" },
+    { "label": "Shelf Life", "value": "6 Months" }
+  ],
+  "trustBadges": [
+    "Dissolves in Cold Milk & Water",
+    "~50 Cups Per 100 g Jar",
+    "100% Freeze-Dried Arabica"
+  ],
+  "visual": {
+    "accentColor": "#75411c",
+    "surfaceColor": "#f6ece0",
+    "labelText": "INSTANT",
+    "subLabel": "FREEZE-DRIED • HOT OR ICED"
+  },
+  "highlights": [
+    "~60 mg caffeine per cup",
+    "Dissolves instantly in cold milk",
+    "100% Vegan • Zero Sugar"
+  ],
+  "benefits": [
+    {
+      "title": "Freeze-Dried Aroma Lock",
+      "detail": "Gentle low-temperature freeze-drying retains real brewed flavour instead of bitter char."
+    },
+    {
+      "title": "Instant Hot or Iced Coffee",
+      "detail": "Dissolves effortlessly even in chilled milk or water—no espresso machine needed."
+    },
+    {
+      "title": "Under ₹5 Per Cup",
+      "detail": "One 100 g jar yields about 50 rich cups (2 g per cup) for travel, hostel, or office desks."
+    }
+  ],
+  "ingredients": [
+    "100% Pure Freeze-Dried Arabica Coffee"
+  ],
+  "servingInstructions": [
+    "Add 1 teaspoon (2 g) of Daily Brew Instant Coffee into a mug or glass.",
+    "Pour 150 ml hot or chilled water (or milk) and stir until dissolved.",
+    "Keep the jar tightly closed in a cool, dry place and use within 6 months of opening."
+  ],
+  "faqs": [
+    {
+      "question": "How much caffeine is in one cup of Daily Brew Instant Coffee?",
+      "answer": "One cup prepared with 1 teaspoon (2 g) contains about 60 mg of caffeine."
+    },
+    {
+      "question": "Does it dissolve in cold water or cold milk?",
+      "answer": "Yes! Our freeze-dried crystals dissolve quickly in both hot and cold water or milk."
+    },
+    {
+      "question": "How many cups does one 100 g jar make?",
+      "answer": "One 100 g jar makes approximately 50 cups at 2 g per serving."
+    },
+    {
+      "question": "How should I store the instant coffee jar?",
+      "answer": "Store tightly closed in a cool, dry place away from moisture and finish within 6 months of opening."
+    }
+  ],
+  "reviews": {
+    "averageRating": 4.7,
+    "totalCount": 118,
+    "items": [
+      {
+        "id": "rev-i1",
+        "author": "Priya G.",
+        "location": "Jaipur",
+        "rating": 5,
+        "verified": true,
+        "date": "2026-11-16",
+        "comment": "Finally an instant coffee that tastes clean even without sugar. Dissolves fast in cold almond milk!"
+      },
+      {
+        "id": "rev-i2",
+        "author": "Aditya M.",
+        "location": "Ahmedabad",
+        "rating": 5,
+        "verified": true,
+        "date": "2026-11-27",
+        "comment": "Great travel jar and awesome value for 50 cups. Zero sour aftertaste."
+      },
+      {
+        "id": "rev-i3",
+        "author": "Ritika B.",
+        "location": "Kolkata",
+        "rating": 4,
+        "verified": true,
+        "date": "2026-12-03",
+        "comment": "Lighter caffeine than the cold brew bottle so it is perfect for my 4 PM cup."
+      }
+    ]
+  }
+}

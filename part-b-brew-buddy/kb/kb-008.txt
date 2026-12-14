@@ -1,0 +1,3 @@
+id: kb-008
+topic: products
+text: Daily Brew Coffee Beans (250 g pack) cost ₹399 and are medium-dark roast 100% Arabica from Chikmagalur. Available in Whole Bean, Coarse Grind (for Cold Brew and French Press), and Fine Grind (for Moka Pot and South Indian Filter).
